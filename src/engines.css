@@ -1,0 +1,38 @@
+@font-face {
+	font-family: "adwaita_sans";
+	src: url("AdwaitaSans-Regular.ttf") format("truetype");
+	font-display: swap;
+}
+
+body{
+	background-image: url("../images/background.png");
+	background-repeat: repeat-y;
+	margin: 0px;
+	font-family: "adwaita_sans";
+}
+
+header{
+	background-color: orange;
+	text-align: center;
+	padding: 10px;
+}
+
+header a{
+	text-decoration: none;
+	color: black;
+	font-size: 22px;
+	margin: 0px 15px;
+}
+
+header a:hover{
+	font-size: 23px;
+}
+
+#icon{
+	height: 36px;
+	margin: 0px 0px -7px 0px;
+}
+
+h1{
+	text-align: center;
+}

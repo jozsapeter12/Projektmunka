@@ -28,10 +28,12 @@ long_line_column=80
 
 [files]
 current_page=3
-FILE_NAME_0=260;CSS;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Fstyle.css;0;8
-FILE_NAME_1=304;HTML;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Findex.html;0;8
-FILE_NAME_2=1198;HTML;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Ftable.html;0;8
-FILE_NAME_3=709;CSS;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Ftable.css;0;8
+FILE_NAME_0=122;CSS;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Fstyle.css;0;8
+FILE_NAME_1=291;HTML;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Findex.html;0;8
+FILE_NAME_2=1093;HTML;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Ftable.html;0;8
+FILE_NAME_3=716;CSS;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Ftable.css;0;8
+FILE_NAME_4=502;HTML;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Fengines.html;0;8
+FILE_NAME_5=538;CSS;0;EUTF-8;1;1;0;%2Fmnt%2Fdata%2FIskola%2FWeb%2FProjektmunka%2Fsrc%2Fengines.css;0;8
 
 [VTE]
 last_dir=/home/peter

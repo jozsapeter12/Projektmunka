@@ -1,7 +1,7 @@
 @font-face {
-  font-family: "adwaita_sans";
-  src: url("AdwaitaSans-Regular.ttf") format("truetype");
-  font-display: swap;
+	font-family: "adwaita_sans";
+	src: url("AdwaitaSans-Regular.ttf") format("truetype");
+	font-display: swap;
 }
 
 body{
@@ -42,10 +42,12 @@ table{
 
 table thead th{
 	border: 5px solid black;
+	padding: 5px 50px;
 }
 
 table tbody td{
-	border: 3px solid gray;
+	border: 3px solid #4C4C4C;
+	padding: 5px 50px;
 }
 
 .content:hover{
