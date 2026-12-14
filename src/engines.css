@@ -36,3 +36,38 @@ header a:hover{
 h1{
 	text-align: center;
 }
+
+.vonal{
+	width: 100%;
+	height: 10px;
+	background-color: darkorange;
+}
+
+.keret{
+	margin: 20px;
+	padding: 15px;
+	display: flow-root;
+	border: 3px solid white;
+	border-radius: 15px;
+}
+
+.keret img{
+	width: 250px;
+	border: 5px solid lightblue;
+	border-radius: 15px;
+	float: left;
+	margin-right: 15px;
+}
+
+p{
+	text-align: justify;
+}
+
+img:hover{
+	transform: scale(1.05);
+}
+
+.keret a{
+	text-decoration: none;
+	font-weight: bold;
+}
